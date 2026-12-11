@@ -23,7 +23,7 @@ Direcompile statis dengan [XboxXBE-Recomp](https://github.com/TGP482/XboxXBE-Rec
 <table>
   <tr>
     <td align="center"><img src="menu.jpg" alt="Menu utama" width="100%"><br><sub>Menu utama</sub></td>
-    <td align="center"><img src="match.jpg" alt="Pertandingan" width="100%"><br><sub>Tampilan Pertandingan</sub></td>
+    <td align="center"><img src="match.jpg" alt="Pertandingan" width="100%"><br><sub>Pertandingan</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="setting.jpg" alt="Akses penyimpanan" width="100%"><br><sub>Peraturan Game</sub></td>
