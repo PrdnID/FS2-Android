@@ -22,12 +22,12 @@ Direcompile statis dengan [XboxXBE-Recomp](https://github.com/TGP482/XboxXBE-Rec
 
 <table>
   <tr>
-    <td align="center"><img src="menu.jpg" alt="Menu utama" width="100%"><br><sub>Menu utama dengan D-pad sentuh</sub></td>
-    <td align="center"><img src="match.jpg" alt="Pertandingan" width="100%"><br><sub>Pertandingan dengan kontrol sentuh dan overlay FPS</sub></td>
+    <td align="center"><img src="menu.jpg" alt="Menu utama" width="100%"><br><sub>Menu utama</sub></td>
+    <td align="center"><img src="match.jpg" alt="Pertandingan" width="100%"><br><sub>Tampilan Pertandingan</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="storage.jpg" alt="Akses penyimpanan" width="100%"><br><sub>Akses penyimpanan</sub></td>
-    <td align="center"><img src="import.jpg" alt="Impor game" width="100%"><br><sub>Impor file game</sub></td>
+    <td align="center"><img src="setting.jpg" alt="Akses penyimpanan" width="100%"><br><sub>Peraturan Game</sub></td>
+    <td align="center"><img src="Credit.jpg" alt="Impor game" width="100%"><br><sub>Game Kredit</sub></td>
   </tr>
 </table>
 
