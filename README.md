@@ -35,7 +35,7 @@ Direcompile statis dengan [XboxXBE-Recomp](https://github.com/TGP482/XboxXBE-Rec
 
 | Perangkat | Prosesor | GPU | Resolusi / Grafik | FPS |
 |:---|:---|:---|:---:|:---:|
-| **Google Pixel 7a**<br><sub>Perangkat utama pengembangan</sub> | Google Tensor G2 | Mali-G710 MP7 | 1080p · Ultra | ![60 FPS](https://img.shields.io/badge/60_FPS-Lancar-2ea44f?style=flat-square) |
+| **Google Pixel 7a**<br><sub>Perangkat Utama</sub> | Google Tensor G2 | Mali-G710 MP7 | 1080p · Ultra | ![60 FPS](https://img.shields.io/badge/60_FPS-Lancar-2ea44f?style=flat-square) |
 | **Samsung Galaxy A07** | MediaTek Helio G99 | Mali-G57 MC2 | 720p · Ultra | ![60 FPS](https://img.shields.io/badge/60_FPS-Lancar-2ea44f?style=flat-square) |
 
 **Arti warna FPS:**
