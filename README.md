@@ -27,7 +27,7 @@ Direcompile statis dengan [XboxXBE-Recomp](https://github.com/TGP482/XboxXBE-Rec
   </tr>
   <tr>
     <td align="center"><img src="setting.jpg" alt="Akses penyimpanan" width="100%"><br><sub>Peraturan Game</sub></td>
-    <td align="center"><img src="Credit.jpg" alt="Impor game" width="100%"><br><sub>Game Kredit</sub></td>
+    <td align="center"><img src="credit.jpg" alt="Impor game" width="100%"><br><sub>Game Kredit</sub></td>
   </tr>
 </table>
 
