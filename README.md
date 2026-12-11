@@ -76,8 +76,7 @@ Build lama yang ditandatangani dengan kunci berbeda harus di-uninstall **sekali*
 
 ## Masalah yang diketahui
 
-- Framerate bisa tidak stabil di sebagian adegan (replay, GameBreaker), terutama di perangkat yang lebih lemah dari yang diuji di atas.
-- Beberapa baris pengaturan warisan dari proyek asal sengaja disembunyikan atau tidak berfungsi.
+- Sementara Tidak Ada
 
 Menemukan bug? Buka [Issues](../../issues) dan sertakan tipe HP, versi Android, versi aplikasi, dan langkah untuk mengulanginya.
 
