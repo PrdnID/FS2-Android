@@ -73,12 +73,6 @@ Formulirnya akan menanyakan tipe HP, prosesor, GPU, versi Android, resolusi, kua
    - salin ISO ke `/storage/emulated/0/PrdnID/FifaStreet2/` (juga `PrdnID/FifaStreet2` di kartu SD).
 4. Mulai game. Di layar judul, sentuh layar setelah tulisan **TAP TO PLAY** muncul.
 
-## Update
-
-Pasang APK versi baru **langsung di atas** versi lama, tanpa uninstall. Pengaturan dan save tetap ada. Aplikasi juga mengecek rilis baru saat dibuka (dan lewat menu Pengaturan) lalu menampilkan daftar perubahan.
-
-Build lama yang ditandatangani dengan kunci berbeda harus di-uninstall **sekali**. Setelah itu semua pembaruan bisa langsung menimpa.
-
 ## Kontrol dan pengaturan
 
 - **Sentuh:** tombol A, X, Y, B bertema kaca, stik kiri yang otomatis sprint bila digeser jauh, tombol geser SKILL 4 arah (D-pad + L), tombol replay, dan D-pad di menu.
