@@ -44,7 +44,7 @@ Direcompile statis dengan [XboxXBE-Recomp](https://github.com/TGP482/XboxXBE-Rec
 | **Samsung Galaxy A07** | MediaTek Helio G99 | Mali-G57 MC2 | 720p · Ultra | ![60 FPS](https://img.shields.io/badge/60_FPS-Lancar-2ea44f?style=flat-square) |
 | **Samsung Galaxy A06** | MediaTek Helio G85 | Mali-G52 MC2 | 720p · Original | ![60 FPS](https://img.shields.io/badge/60_FPS-Lancar-2ea44f?style=flat-square) |
 | **Realme Note 60** | Unisoc T612 | Mali-G57 MP1 | 720p · Ultra | ![60 FPS](https://img.shields.io/badge/60_FPS-Lancar-2ea44f?style=flat-square) |
-| **Redmi 15C** | MediaTek Helio G81-Ultra | Mali-G52 MC2 | 720p · Ultra | ![60 FPS](https://img.shields.io/badge/60_FPS-Lancar-2ea44f?style=flat-square) |
+| **Redmi 10C** | Qualcomm Snapdragon 680 | Andreno 610 | 720p · Ultra | ![60 FPS](https://img.shields.io/badge/60_FPS-Lancar-2ea44f?style=flat-square) |
 
 **Arti warna FPS:**
 ![Lancar](https://img.shields.io/badge/46%E2%80%9360_FPS-Lancar-2ea44f?style=flat-square)
