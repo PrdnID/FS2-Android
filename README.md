@@ -1,6 +1,6 @@
 <div align="center">
 
-**🇮🇩 Indonesia** · [🇬🇧 English](README.en.md)
+**🇮🇩 Indonesia** · [🇬🇧 English](README_en.md)
 
 # FIFA Street 2 untuk Android
 
